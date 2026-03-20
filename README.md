@@ -1,2 +1,3 @@
-# core-content-cms-vfgb
-Automated issue comment bot repository
+# Core Content Cms Vfgb
+
+Automated issue comment bot repository.
